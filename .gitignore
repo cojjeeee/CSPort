@@ -1,0 +1,35 @@
+# Virtual environment
+portenv/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Django database
+db.sqlite3
+db.sqlite3-journal
+
+# Uploaded media
+media/
+
+# Collected static files
+staticfiles/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
